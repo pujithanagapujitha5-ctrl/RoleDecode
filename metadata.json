@@ -1,0 +1,6 @@
+{
+  "name": "RoleDecode",
+  "description": "AI-powered job and internship description simplifier and beginner-friendly skill roadmap generator for students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
